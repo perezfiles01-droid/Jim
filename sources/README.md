@@ -15,6 +15,29 @@ Rules:
 - The older `evidence_*.csv` files stay at the repo root because `STATUS.md`
   and the checks cite them by path. They are registered here as well.
 
+## WHERE EVERY SOURCE FILE IS (start here)
+
+| Kind | Where | What is there |
+|---|---|---|
+| Test tenant system exports | this repo, `sources/test/` and Drive folder below | Cloud Governance Workspace report, M365 site usage, M365 activity user detail, Entra users |
+| Production client manual files (personal data) | **Google Drive only**, folder "EDRMS report - source files" (id `1W_U5oNIkt7WlCRKn7JYTJzWBhRUxsBzh`), subfolder "Production - client manual files" (id `1NrUkvxWodLebdPawk1rvxVx9VfBuZjKi`) | HR All Users (xlsx, AP pivot xlsx and csv), Cornerstone training, Knowledge check, Utilization Report Dropdown (site list with divisions), Declared Records Merged |
+| Anonymised samples of those production files | this repo, `sources/production/samples/` | First 15 rows of each, real column headers, names and emails replaced by codes, document titles and folder paths removed. Use these to see the columns and example values |
+| Old database design (superseded 30 Nov 2026) | Drive subfolder "Old database design (superseded)" (id `1o2Lb9B5jqQ6JFo0QBA71CgiD_trOLEA2`) | Database_Design_12.03.xlsx. The 26 Nov deck is not uploaded (too large from a session) |
+| Current database design | this repo, `EDRMS_Utilization_Report_Database_Design_2026-11-30.xlsx` | Draft from report 1.0.0.46 |
+| Practice PostgreSQL database | Floot project "EDRMS Reporting Database Admin" | All design tables, loaded with the client files anonymised |
+
+Not yet in Drive (over the upload size limit from a session; the requester keeps the original): `Number_of_Participant_and_Completion.xlsx` (3.7 MB), `EDRMS_Declared_Records_Merged.xlsx` (11.9 MB), `EDRMS_Utilization_Reports_Database_Design.pptx` (4.5 MB).
+
+### Columns the report (1.0.0.46) needs from each system export (decided 30 Nov 2026)
+
+| Source | Columns used | Not needed |
+|---|---|---|
+| Cloud Governance Workspace report | ID, URL, Name, EDRMS Site Type, Department, Status, Last Active Time, Created Time, Primary Business Owner, Storage Used (GB) | the other ~93; Division and Site URL are empty |
+| M365 SharePoint site usage | Site Id (joins to CG ID), File Count, Storage Used (Byte), Report Refresh Date | Site URL is empty; sharing, link and page columns |
+| M365 SharePoint activity user detail | User Principal Name, Viewed Or Edited File Count (active if above 0), Last Activity Date, Report Refresh Date | the rest. No site column, so active users are bank-wide or by HR department only |
+| Entra users | **Not needed.** Only 11 columns, no department. HR list covers headcount and department | |
+| Records table (drm-npr) | SiteUrl, CreatedDate, CreatedBy, LibraryName, IsDeleted, EDRMSMeta (HasPhysical), FileMeta (FileType) | Title, FolderPath |
+
 ## Held in the repo
 
 | File | Tenant | Exported | Rows | What it gives the report |
