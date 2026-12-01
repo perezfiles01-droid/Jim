@@ -59,9 +59,9 @@ current design into it is **`PORT_PLAN.md`**.
 The working copy lives only in a session's scratch space, so a new session starts
 from the latest delivered zip.
 
-1. **Latest version:** 1.0.0.51. It is in the requester's Google Drive as
-   `UtilizationReport-src.zip` (Drive file id `1vUS2mymyd7d86Fpw7qolxCKWEPEea4uN`).
-   The built package is `edrms-utilization-report.sppkg` (id `1yUs-GD3Otc3qa8Ff5NkvWtn3S7Ei2da3`).
+1. **Latest version:** 1.0.0.52. It is in the requester's Google Drive as
+   `UtilizationReport-src.zip` (Drive file id `1byM8Z8dAkYh1OkCW3spOE2Kd6mRufuRd`).
+   The built package is `edrms-utilization-report.sppkg` (id `1zR2ZQN88zK1Jm3RzVk3lqd7J6SQdKmPY`).
    Older copies are titled "(old)".
 2. **Fetch it:** download it with the Drive connector. If that is too large, ask the
    requester for a read-only Drive token through the secure credential form (OAuth
