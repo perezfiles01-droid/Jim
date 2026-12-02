@@ -229,3 +229,4 @@ AP_All_Users… files are pivot versions of the HR list.
 - Deck: 2 Import slides added (how it works with the report screens; frequency, what each source feeds, rules); 28 slides.
 - Session script written (Word file + speaker notes in the deck, which is now the requester's edited copy).
 - Deck slide 2: permissions panel restored (ACG job, Graph Sites.Read.All, Purview AuditLogsQuery.Read.All; not needed: User.Read.All, Reports.Read.All); arrow labels no longer cover text; script updated.
+- Deck slide 2: bottom row now has "Manual files: Site list (VLOOKUP SITE) · HR All Users list · eTraining completion" (labels ready to hyperlink) beside "Database design: [ paste link here ]".
