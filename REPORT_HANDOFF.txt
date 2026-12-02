@@ -1,6 +1,6 @@
 EDRMS UTILIZATION REPORT: HOW TO CONTINUE IN A NEW CHAT
 =======================================================
-Last updated: 2 Dec 2026. Current version: 1.0.0.55.
+Last updated: 2 Dec 2026. Current version: 1.0.0.56.
 
 
 FIRST: the current state, decisions, open items and every file are in the Google
@@ -123,8 +123,8 @@ B5. Formatting (exactly the developers' style)
      reformat them wholesale, only edit the lines needed.
 
 B6. Deliver (every change)
-   1. Raise the version in config/package-solution.json (1.0.0.55 ->
-      1.0.0.56 and so on) and rebuild.
+   1. Raise the version in config/package-solution.json (1.0.0.56 ->
+      1.0.0.57 and so on) and rebuild.
    2. Update CHANGES.md at the zip root: the version line, a summary
       bullet and the new/changed/removed file lists.
    3. Commit in the local git.
@@ -143,11 +143,11 @@ B6. Deliver (every change)
       test copy, not in SharePoint), the App Catalog link with Replace,
       and Ctrl+Shift+R.
 
-B7. What the report looks like now (1.0.0.55), so nothing is undone
-   - Bank-wide overview (1.0.0.55, Mockup A): no separate Filters panel. Department
-     and Count by sit in the Filtered results panel (one row: title, Department,
+B7. What the report looks like now (1.0.0.56), so nothing is undone
+   - Bank-wide overview (1.0.0.55 Mockup A, 1.0.0.56 D1): no separate Filters panel.
+     Department, Display and Count by sit in the Filtered results panel (one row: title, Department,
      Count by, "N of M departments . Cumulative/MTD") and change results and chart.
-     Report type, Display, Show # and View are one grey row inside the chart card,
+     Report type, Show # and View are one grey row inside the chart card,
      spread across its width, chart only. Result boxes show "of X bank-wide" only
      when some departments are chosen.
    - Fits the screen in view mode; hides SharePoint's space below the web

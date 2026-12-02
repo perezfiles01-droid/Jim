@@ -20,10 +20,10 @@ fixed name. When a file changes, the file in the folder is replaced, never dupli
 | Database Design - Util Reports.xlsx | The requester's database design, current version | 1XegbYnDMkwN10godEoASE0rThCmIN-Ug |
 | Report Sources and Database deck.pptx | 11 slides on the ADB template (ITD title slide, footer, "INTERNAL" line): 1 title; 2-8 each report screen with numbered callouts (figure, table, source); 9 where each source comes from; 10 table diagram with arrows; 11 manual files vs system jobs, permissions needed, 3 link labels to hyperlink | (see folder) |
 | File Formats Source slide.pptx | 1 slide: File Formats Identified from FileType | 1qFjOmNGE-6ZplDt8mZYGanY-jgrz5kdp |
-| UtilizationReport-src.zip | Developers' code, current version 1.0.0.55 | 1dVNPZyJuyRkk9OmI2z-rVmIvlg_dzE83 |
-| edrms-utilization-report.sppkg | Developers' built package, 1.0.0.55 | 1sgqv6iq4b5earHABEjycgSwttPl3zy6w |
-| UtilizationReport-src 1.0.0.54 (old).zip / edrms-utilization-report 1.0.0.54 (old).sppkg | Previous pair, kept one version back | 1vlKm3oO4RsptTXtEyzLtyBhGj4HtlLyO / 1sZt-JzyqApjbAnPzSvtRi0MPjcfR-Rmw |
-| EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.90 | 1jbYwVXYwqOTtx1MgUUzQHOIa_3HdfIlV |
+| UtilizationReport-src.zip | Developers' code, current version 1.0.0.56 | 1yjzgwwc114g1WzcEtpVumnAoyi4Qf7Ti |
+| edrms-utilization-report.sppkg | Developers' built package, 1.0.0.56 | 1KmXr5cR5tquZQYLl6qRRHb3vaFtbhTAz |
+| UtilizationReport-src 1.0.0.55 (old).zip / edrms-utilization-report 1.0.0.55 (old).sppkg | Previous pair, kept one version back | 1dVNPZyJuyRkk9OmI2z-rVmIvlg_dzE83 / 1sgqv6iq4b5earHABEjycgSwttPl3zy6w |
+| EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.91 | 1SYT1Sh46Jmmmt3WFrOWxwPgKgw9_WS3- |
 | EDRMS Declared Records Merged.xlsx | Client file: site list, tab "VLOOKUP SITE" (personal data) | 1DQvBSs3qazTOqZZr-2R3yuWqV7fAjUUY |
 | All_Users_Staff_Consultants_Contractors.xlsx | Client file: HR All Users list (personal data) | 1wjSiVfYNuqSfYwNdYedrK6X6Qn02O-we |
 | Number_of_Participant_and_Completion.xlsx | Client file: Cornerstone eTraining completion (personal data) | 1JUyT2RVAkQ7GDAZMRFpHHQYhVf7NC16s |
@@ -70,9 +70,10 @@ prototype web part. Ask before making a change.
 | 1.0.0.53 | 1 Dec | Import moved to bottom of sidebar ("Import files", styled like Export); one upload per file; fixed hidden pop-up panels (Fluent layer host) |
 | 1.0.0.54 | 1 Dec | Import panel = the client's 3 files with the client's own column names; searches every sheet and first 15 rows for the header |
 | 1.0.0.55 | 2 Dec | Mockup A: Department + Count by in the Filtered results panel (results and chart); Report type, Display, Show #, View in a row in the chart card (chart only); "of X bank-wide" under each result box only when some departments are chosen; "N of M departments · Cumulative" line |
-| Prototype | | 1.0.83 → 1.0.89 alongside; 1.0.90 = 1.0.0.55 (Floot rebuilt too) |
+| 1.0.0.56 | 2 Dec | Mockup D1: Display (Month/Year) moves up to the Filtered results panel (results and chart); scope line adds the period (e.g. "Nov 2026"); long "of X bank-wide" lines end in "…" with the full text on hover |
+| Prototype | | 1.0.83 → 1.0.89 alongside; 1.0.90 = 1.0.0.55; 1.0.91 = 1.0.0.56. Floot is on 1.0.0.55 (1.0.0.56 upload to Floot was blocked by a permission check; to redo) |
 
-Next version: 1.0.0.56 (prototype 1.0.91).
+Next version: 1.0.0.57 (prototype 1.0.92).
 
 ## 4. Decisions made
 
@@ -207,3 +208,4 @@ AP_All_Users… files are pivot versions of the HR list.
   pointers in REPORT_HANDOFF.txt and sources/README.md. From now on both logs are updated together.
 - Explained Month vs Year under Cumulative with 1 period (same end date, so same figures: normal).
 - Delivered 1.0.0.55 (Mockup A filter layout), prototype web part 1.0.90 and Floot (same build), checked in a test copy (build 0 errors / 316 warnings; browser checks pass, no page scroll at 1600x900, 1840x1050, 2560x1440).
+- Delivered 1.0.0.56 (Display moved up, mockup D1) and prototype 1.0.91; Floot still on 1.0.0.55.
