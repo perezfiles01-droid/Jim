@@ -293,3 +293,21 @@ Comparison with Cloud Management "No. Documents" (pending):
 | HR_HongKong | 197 | 34 | pending |
 
 Key question: does Cloud Management count system libraries (Style Library, Site Assets, Site Pages)? The client reference file did (Site Assets, Site Pages).
+
+### Cloud Management result for HR_HongKong (Configuration Report, 2 Dec 2026)
+
+Site Summary: No. Libraries 8, **No. Documents 85**, No. List Attachments 0, **No. File Types 8**.
+
+| Library | SharePoint ItemCount (incl. folders) | Cloud Management File/Attachment Count |
+|---|---|---|
+| Auditing | 3 | 3 |
+| Budgeting Preparation, Implementation and Monitoring | 0 | 0 |
+| Documents | 27 | 18 |
+| Form Templates | 0 | 0 |
+| Site Collection Documents | 4 | 3 |
+| Site Collection Images | 0 | 0 |
+| Site Pages | 0 | 0 |
+| Style Library | 163 | 61 |
+| Total | 197 | 85 |
+
+Finding: Cloud Management "No. Documents" = files only (no folders) in every non-hidden library, including system libraries (Style Library 61), plus list attachments. The 197 vs 85 gap is folders. To match in Graph: count FSObjType 0 in every non-hidden library, system ones included (the Graph lists call hides Style Library, Site Pages and Form Templates, so they must be read by id/title), and add list attachments. Graph search is not suitable (returned 0 for this site).
