@@ -1,5 +1,35 @@
 # Project context
 
+## START HERE: the standing way of working (requester, 2 Dec 2026)
+
+The requester should never have to repeat this. In every new chat about the EDRMS
+Utilization Report, before answering:
+
+1. **Read the Drive folder "R2026.4 Utilization Report"** (id `1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a`)
+   with the Google Drive connector, starting with `Discussion Log.md`. That folder is the home
+   of every current file. `DISCUSSION_LOG.md` in this repo is its mirror (people by role only).
+2. Then read `REPORT_HANDOFF.txt` and `DEV_SOURCE_GUIDELINES.md` for how to build and deliver.
+
+Then, for any request:
+
+- **Report change:** ask first (clickable options, one marked Recommended). Then build it in
+  the developers' code (next version per the log), deliver `edrms-utilization-report.sppkg` +
+  `UtilizationReport-src.zip`, and rebuild the Floot app and the prototype web part
+  (`EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg`, next version per the log).
+- **Files:** a changed file replaces the same-named file in the Drive folder (new copy in, old
+  copy to the bin; never two copies). Keep one "… (old)" developers' pair. Files over 10 MB
+  cannot be uploaded from a session: give the requester the folder link to drag it in.
+- **After every piece of work, update both logs in the same step:** `Discussion Log.md` in
+  Drive (full names) and `DISCUSSION_LOG.md` here (roles: "lead developer", "client
+  contacts", "client's EDRMS lead"; no personal names or emails). Update the Drive sendoff
+  file too if anything in it changes. Commit and merge to `main`.
+- **Client files hold personal data:** Drive only, never this public repo. Here they appear
+  by name and Drive link only.
+- **Anything pointing to a file points to Drive**, not a repo path, unless the file exists
+  only here (the prototype, tools, anonymised samples).
+- **Answers:** simple, with tables or examples. When asked for a reply to the developer or
+  the client, give a short message ready to paste.
+
 ## WHERE REPORT CHANGES GO NOW: the developers' code port (read before anything else)
 
 Standing instruction from the requester, 25 Nov 2026. **Every future change to

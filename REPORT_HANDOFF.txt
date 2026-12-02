@@ -3,6 +3,12 @@ EDRMS UTILIZATION REPORT: HOW TO CONTINUE IN A NEW CHAT
 Last updated: 1 Dec 2026. Current version: 1.0.0.54.
 
 
+FIRST: the current state, decisions, open items and every file are in the Google
+Drive folder "R2026.4 Utilization Report" (id 1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a),
+file "Discussion Log.md" (mirrored here as DISCUSSION_LOG.md). Read it first.
+See "START HERE" in CLAUDE.md for the standing way of working.
+
+
 PART A. FOR YOU (THE REQUESTER)
 -------------------------------
 

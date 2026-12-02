@@ -17,6 +17,8 @@ Rules:
 
 ## WHERE EVERY SOURCE FILE IS (start here)
 
+**Main home for every current file: Google Drive folder "R2026.4 Utilization Report"** (id `1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a`, https://drive.google.com/drive/folders/1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a). It holds the four production client files (site list, HR list, Cornerstone, Dropdown sample), the design workbook, decks, the developers' pair and the prototype .sppkg. Its file table with Drive ids is in `DISCUSSION_LOG.md` section 1. Anything below that points at a file in this repo is a copy; Drive wins.
+
 | Kind | Where | What is there |
 |---|---|---|
 | Test tenant system exports | this repo, `sources/test/` and Drive folder below | Cloud Governance Workspace report, M365 site usage, M365 activity user detail, Entra users |
@@ -26,7 +28,7 @@ Rules:
 | Current database design | this repo, `EDRMS_Utilization_Report_Database_Design_2026-11-30.xlsx` | Draft from report 1.0.0.46 |
 | Practice PostgreSQL database | Floot project "EDRMS Reporting Database Admin" | All design tables, loaded with the client files anonymised |
 
-Not yet in Drive (over the upload size limit from a session; the requester keeps the original): `Number_of_Participant_and_Completion.xlsx` (3.7 MB), `EDRMS_Declared_Records_Merged.xlsx` (11.9 MB), `EDRMS_Utilization_Reports_Database_Design.pptx` (4.5 MB).
+Since 2 Dec 2026 `Number_of_Participant_and_Completion.xlsx` and `EDRMS Declared Records Merged.xlsx` are in the R2026.4 folder. Still not in Drive: `EDRMS_Utilization_Reports_Database_Design.pptx` (4.5 MB).
 
 ### Columns the report (1.0.0.46) needs from each system export (decided 30 Nov 2026)
 

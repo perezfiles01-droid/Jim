@@ -1,0 +1,200 @@
+<!-- Mirror of "Discussion Log.md" in the Google Drive folder "R2026.4 Utilization Report"
+     (id 1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a). Same content; people shown by role here,
+     full names only in Drive. Files live in Drive; update both together. -->
+
+# EDRMS Utilization Report: discussion log
+
+Last updated: 2 Dec 2026. This file is the detailed record of the working chat. It is
+replaced (not added to) each time it is updated, so it always shows the current state.
+
+## 1. Where everything is
+
+**Working folder (Google Drive):** "R2026.4 Utilization Report"
+(folder id 1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a). Every current file lives here under a
+fixed name. When a file changes, the file in the folder is replaced, never duplicated.
+
+| File in the folder | What it is | Drive id |
+|---|---|---|
+| Discussion Log.md | This file | (see folder) |
+| SENDOFF - paste into new chat.md | Paste into a new chat to continue | (see folder) |
+| Database Design - Util Reports.xlsx | The requester's database design, current version | 1XegbYnDMkwN10godEoASE0rThCmIN-Ug |
+| Report Sources and Database deck.pptx | 11 slides on the ADB template (ITD title slide, footer, "INTERNAL" line): 1 title; 2-8 each report screen with numbered callouts (figure, table, source); 9 where each source comes from; 10 table diagram with arrows; 11 manual files vs system jobs, permissions needed, 3 link labels to hyperlink | (see folder) |
+| File Formats Source slide.pptx | 1 slide: File Formats Identified from FileType | 1qFjOmNGE-6ZplDt8mZYGanY-jgrz5kdp |
+| UtilizationReport-src.zip | Developers' code, current version 1.0.0.54 | 1vlKm3oO4RsptTXtEyzLtyBhGj4HtlLyO |
+| edrms-utilization-report.sppkg | Developers' built package, 1.0.0.54 | 1sZt-JzyqApjbAnPzSvtRi0MPjcfR-Rmw |
+| UtilizationReport-src 1.0.0.53 (old).zip / edrms-utilization-report 1.0.0.53 (old).sppkg | Previous pair, kept one version back | 1c7FaPiuJjKURC-7M4T6bHQ-OeAGE82g3 / 1TFTzzE7QFC_F92TZ86uyF6cakQ6Jz-Df |
+| EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.89 | 1eSF989QjnFk9SGHGaC9gK2t2jbtP8HkC |
+| EDRMS Declared Records Merged.xlsx | Client file: site list, tab "VLOOKUP SITE" (personal data) | 1DQvBSs3qazTOqZZr-2R3yuWqV7fAjUUY |
+| All_Users_Staff_Consultants_Contractors.xlsx | Client file: HR All Users list (personal data) | 1wjSiVfYNuqSfYwNdYedrK6X6Qn02O-we |
+| Number_of_Participant_and_Completion.xlsx | Client file: Cornerstone eTraining completion (personal data) | 1JUyT2RVAkQ7GDAZMRFpHHQYhVf7NC16s |
+| Utilization_Report_Dropdown.xlsx | Client file: small 72-row sample, not the provision file | 1qjf7uDgMONjl4G1aS6UVcgyvRaGzNaK4 |
+
+The four client files were added 2 Dec 2026 at the requester's request (the working folder is
+private). Copies of the HR list and Dropdown also sit in "EDRMS report - source files".
+
+**Client source files (personal data, private):** Drive folder "EDRMS report - source files"
+(id 1W_U5oNIkt7WlCRKn7JYTJzWBhRUxsBzh), subfolder "Production - client manual files"
+(id 1NrUkvxWodLebdPawk1rvxVx9VfBuZjKi). Never copy these into a public place.
+
+**Other places:**
+- Floot app (report demo): https://edrms-reporting-suite.floot.app (project d7e7628e-eaf3-4858-8a43-8341612737b4)
+- Floot practice database browser: https://edrms-reporting-db-admin.floot.app (project a42346cb-40e4-47ef-af4c-c07156d0e7df).
+  NOTE: its tables still follow the 30 Nov design (still has SiteDivisionList, SiteActivityUser,
+  LibraryActivityUser, IsProduction; lacks SiteUserDailyActivity, FileType, ReportMonth,
+  EDRMSUsers.DivisionId). Not yet synced to the current workbook.
+- GitHub repo perezfiles01-droid/Jim (public): handoff docs REPORT_HANDOFF.txt,
+  DEV_SOURCE_GUIDELINES.md, PORT_PLAN.md, CHANGES history; no client data there.
+- SharePoint App Catalog (upload the .sppkg, choose Replace):
+  https://7rkd12.sharepoint.com/sites/appcatalog/_layouts/15/tenantAppCatalog.aspx/manageApps
+
+## 2. People
+
+- Requester (me): BA on the ADB EDRMS Utilization Report.
+- Lead developer: developer reviewing the database design and building the backend.
+- Client contacts (two) who confirmed the Active Users definition.
+
+## 3. Report versions delivered (developers' code)
+
+Every report change goes into the developers' code, delivered as the pair
+edrms-utilization-report.sppkg + UtilizationReport-src.zip, then rebuilt for Floot and the
+prototype web part. Ask before making a change.
+
+| Version | Date | Change |
+|---|---|---|
+| 1.0.0.47 | 30 Nov | Active Users wording "still employed" (later reversed) |
+| 1.0.0.48 | 1 Dec | Breakdown result boxes follow Date Range (Previous month); sample data differs between months |
+| 1.0.0.49 | 1 Dec | Active Users = used an EDRMS site in the selected period; Inactive = Headcount − Active |
+| 1.0.0.50 | 1 Dec | Month shown once under "Filtered results" (cards no longer move); tooltip briefly "last 180 days" |
+| 1.0.0.51 | 1 Dec | Active Users tooltip back to "…in the selected period" (no 180 days) |
+| 1.0.0.52 | 1 Dec | Department Insights moved under "For future release", disabled |
+| 1.0.0.53 | 1 Dec | Import moved to bottom of sidebar ("Import files", styled like Export); one upload per file; fixed hidden pop-up panels (Fluent layer host) |
+| 1.0.0.54 | 1 Dec | Import panel = the client's 3 files with the client's own column names; searches every sheet and first 15 rows for the header |
+| Prototype | | 1.0.83 → 1.0.89 alongside |
+
+Next version: 1.0.0.55 (prototype 1.0.90).
+
+## 4. Decisions made
+
+**Definitions (confirmed with the client 1 Dec):**
+- Number of ADB Users = Approximate ADB Headcount, from the BPMSD HR list.
+- Active Users = people who opened, edited or uploaded a file on an EDRMS site in the selected
+  period, from the Purview audit log stored in the database (history kept beyond 180 days;
+  period follows the filter, no fixed 180 days).
+- Inactive Users = Headcount − Active Users.
+- Training completion comes from Cornerstone.
+- "Last access" dates are shown per site only, never combined per department (client contact).
+- HR "Is Active" = still employed (used for headcount), not the same as Active Users.
+- ACG "Active" status = site is open (not archived/locked/deleted); not usage.
+
+**Database design (requester's workbook, current):**
+- Relationship: Department 1–n Division, Division 1–n Site (Divisions.DepartmentId,
+  EDRMSSites.DivisionId).
+- SiteDivisionsList REMOVED (agreed with the lead developer). The site list (VLOOKUP SITE) is imported only
+  when the client's site list changes; each import matches sites by URL and writes
+  EDRMSSites.DivisionId directly. Weekly ACG sync must not overwrite DivisionId. New sites
+  get a division at the next upload.
+- How the import sets DivisionId (explained 2 Dec): file row URL → matching EDRMSSites row
+  (site already there from the ACG Workspace report); file Division code → Divisions table
+  (kept; filled from the HR list and site list codes) → DivisionId → written on the site.
+  Department follows through Divisions.DepartmentId. The Department > Division > Site tree in
+  the breakdown is built with EDRMSSites → Divisions → Departments joins; sites with no
+  DivisionId should show under "Unassigned".
+- Reason for removing SiteDivisionsList: not recorded from the lead developer. Inferred: each site has one
+  division, so one column on the site replaces the link table (fewer joins, no site with two
+  or no divisions). Ask the lead developer if his own reason is wanted on record.
+- URL matching strategy: normalise (lower case, no trailing slash), match by URL only;
+  unmatched file rows listed and counted in ReportImportBatches.UnmatchedRows; ACG sites not in
+  the file show as "Unassigned"; client fixes the file and re-imports.
+- Departments filled by the imports: union of department codes in the VLOOKUP site list and
+  the HR list (HR has more departments). DepartmentName has no source yet (files only have codes).
+- Divisions in HR: 206 divisions, 197 under one department; 9 appear under two because of old
+  codes (SG vs SD1/SD3/SD2, BPMS vs BPMSD, DOC vs DOCK), CCSD/SD2 move, and BRM (ITD person
+  based in a resident mission). Treated as 1–n; map old codes on import.
+- Added: 9 Divisions; 17 SiteUserDailyActivity (person × site × day from Purview);
+  EDRMSUsers DepartmentId, DivisionId, IsActive, CompletedEdrmsTraining,
+  TrainingCompletedDate, ReportMonth (one copy of the HR list per month, for Previous month
+  headcount); EDRMSLibraryDocumentSummaries.FileType (row = library × month × file type);
+  EDRMSLibraries kept (links library → site).
+- Removed: SiteActivityUser, LibraryActivityUser; unused columns in EDRMSSites,
+  EDRMSSiteUsage, Departments, EDRMSUsers (EntraUserObjectId, UserType); DepartmentManualFigures.
+- File Formats Identified = distinct FileType with files for the selected sites and month
+  (Microsoft Graph job, not built or tested yet).
+- Current sheet numbers: 8 Departments, 9 Divisions, 10 EDRMSSites, 11 EDRMSUsers,
+  12 EDRMSSiteUsage, 13 ReportImportDataSyncRun, 14 ReportImportBatches, 15 EDRMSLibraries,
+  16 EDRMSLibraryDocumentSummaries, 17 SiteUserDailyActivity; 4 Records (existing).
+
+**Figures and their tables (Bank-wide Oversight):**
+| Figure | Table(s) |
+|---|---|
+| EDRMS Sites, Active/Inactive Sites | 10 EDRMSSites + 12 EDRMSSiteUsage.LastActivityDate in month |
+| Documents, Storage | 12 EDRMSSiteUsage (FileCount, StorageUsedBytes) |
+| File Formats Identified | 16 EDRMSLibraryDocumentSummaries.FileType via 15 EDRMSLibraries |
+| Records Declared, Declaration Rate | 4 Records (+ Documents) |
+| Physical, Share of Physical | 4 Records EDRMSMeta HasPhysical |
+| Headcount, Training, Completion Rate | 11 EDRMSUsers (by ReportMonth, Department, Division) |
+| Active/Inactive Users | 17 SiteUserDailyActivity (Purview) |
+| Data as of | 13 ReportImportDataSyncRun |
+
+**Purview operations for Active Users (recommended):** FileAccessed, FileModified,
+FileUploaded (core); optionally FileAccessedExtended, FileModifiedExtended, FileDownloaded,
+FilePreviewed, FileCheckedIn/Out, FileRenamed/Moved/Copied. Exclude PageViewed (optional),
+FileDeleted, SearchQueryPerformed, ListViewed, system accounts. Not yet checked against ADB logs.
+
+**Weekly vs monthly sources:** each source loads on its own schedule and is logged in
+ReportImportBatches; the report refreshes weekly with the latest each source has; ratios
+should use both figures from the same month-end.
+
+## 5. Manual imports (report Import panel, 1.0.0.54)
+
+| Section | Client file | Columns checked |
+|---|---|---|
+| Site list | EDRMS Declared Records Merged.xlsx, tab "VLOOKUP SITE" (955 sites, 946 unique URLs, Production Yes 813 / No 142) | URL, Department, Division, Production |
+| HR All Users list | All_Users_Staff_Consultants_Contractors.xlsx (header row 3 on sheet "Detail1"; also tab "Employees All User") | Email Id, Is Active, Department, Division |
+| eTraining completion | Number_of_Participant_and_Completion.xlsx (Cornerstone; header row 9 on sheet "(2)") | User - User Email, Training - Training Title, Transcript - Transcript Status, Transcript - Transcript Completed Date |
+
+The panel only checks files today; saving into tables is backend work for the developers.
+The Utilization_Report_Dropdown.xlsx (72 rows) is a small sample, not the provision file.
+AP_All_Users… files are pivot versions of the HR list.
+
+## 5b. Permissions for the system jobs (from the developers' API list)
+
+| Permission | For | Status |
+|---|---|---|
+| ACG (Cloud Governance) job permission / whitelisting | 10 EDRMSSites (Workspace report) | Needed ("backbone" of the report); ticket filed by the client's EDRMS lead, issue on which container to whitelist |
+| Reports.Read.All (Application) | 12 EDRMSSiteUsage (M365 usage report) | Needed |
+| AuditLogsQuery.Read.All (Application) | 17 SiteUserDailyActivity (Purview) | Needed |
+| Graph permission for libraries/files | 15, 16 (FileType) | To confirm (not in the developers' list yet) |
+| User.Read.All (Application) | Entra users | No longer needed: HR file replaces Entra |
+
+## 6. Open items
+
+1. Confirm HR Email Id = Microsoft 365 sign-in (UPN); Active Users matching depends on it.
+2. Test/UAT site exclusion: VLOOKUP has Production Yes/No, but IsProduction is not in the
+   current design; decide how the developers exclude test sites.
+3. Purview weekly import feasibility (lead developer); retention in ADB tenant (180 days or 1 year).
+4. Microsoft Graph job for FileType: not built or tested.
+5. Developers' Web API needs queries for every figure; today it returns only Active Sites,
+   Documents, Records Declared and sites per department; the rest is sample data.
+6. The lead developer's question whether the imports are a new CR: confirm with the lead/client.
+7. DepartmentName source (full names) not available.
+8. Practice database in Floot not yet updated to the current design.
+9. Workbook tidy items on EDRMSUsers: A2 description still says "one row per person";
+   ReportMonth row missing Release Effective and Remarks; Departments descriptions still say
+   "Department list" import.
+10. Import rule for a Division code in the site list that is not in Divisions (old codes):
+    map or flag the row.
+11. Tell the lead developer: ACG sync updates only its own columns and never DivisionId (message drafted 2 Dec).
+
+## 7. Last conversation points
+
+1 Dec, with the lead developer:
+- Agreed: remove SiteDivisionsList; keep the site list import; DivisionId set at import.
+- Sent the lead developer the database design changes summary and points to review.
+- The lead developer could not open ADB SharePoint links; files to be sent directly in Teams
+  (HR and Cornerstone files contain names and emails).
+- Explained Department 1–n Division 1–n Site to the lead developer.
+
+2 Dec (requester only):
+- Walked through how DivisionId is set without SiteDivisionsList, why ACG must not overwrite
+  it, and how the Department > Division > Site tree is still built.
+- Saved the four client files into the working folder.
