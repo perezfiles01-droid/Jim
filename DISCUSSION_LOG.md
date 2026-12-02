@@ -198,3 +198,6 @@ AP_All_Users… files are pivot versions of the HR list.
 - Walked through how DivisionId is set without SiteDivisionsList, why ACG must not overwrite
   it, and how the Department > Division > Site tree is still built.
 - Saved the four client files into the working folder.
+- Renamed the working folder to "R2026.4 Utilization Report". Set up GitHub to mirror it:
+  DISCUSSION_LOG.md (people by role), "START HERE" standing workflow in CLAUDE.md, Drive
+  pointers in REPORT_HANDOFF.txt and sources/README.md. From now on both logs are updated together.
