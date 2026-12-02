@@ -189,6 +189,7 @@ AP_All_Users… files are pivot versions of the HR list.
 13. Proposed import rules (not yet confirmed with the lead developer): (a) division code not in Divisions → create it under the row's department and log it in ReportImportBatches; flag the row only if the department is unknown too; (b) division = department code (382 of 955 sites) or blank → the department's "HQ" division. Checked 2 Dec: 11 of 34 VLOOKUP division codes (367 sites) are not HR divisions.
 14. Deck: Morph stories done for every card (2 Dec). The relationship diagram was removed from the deck; slide 2 (how each table is filled) may still show EDRMSSites.DepartmentId.
 15. Active Sites definition, asked to the client 2 Dec: (a) Cloud Governance Workspace report Site Status = Active (site open; what is used now) or (b) used in the month, from ACG "Last Active Time" or M365 "Last Activity Date" (design notes planned M365). Also Inactive = not active, and whether Production = No sites are excluded. Waiting for the answer.
+16. Sources update (2 Dec): Active Sites comes from Cloud Governance (said by the client side). Proposed: one Graph job fills Documents, Storage (library quota used, includes versions) and File Formats per site, so the M365 usage report and Reports.Read.All are no longer needed. FileType stays in its own table (site × month × file type; could replace library level, check nothing needs libraries). Weekly vs monthly sources: proposed "month close" (weekly loads replace the current month; last load of the month frozen as month-end; previous months use month-end figures; each card (i) shows its own source date). To confirm with the lead developer.
 11. Tell the lead developer: ACG sync updates only its own columns and never DivisionId (message drafted 2 Dec).
 
 ## 7. Last conversation points
@@ -216,3 +217,4 @@ AP_All_Users… files are pivot versions of the HR list.
 - Deck: card stories open straight on the highlighted card (no repeated clean-screen slide); 32 slides.
 - Deck: relationship and sources slides removed, "how each table is filled" moved to slide 2, headline back-slide removed (29 slides).
 - Drafted the client question on the meaning of Active Sites (item 15).
+- Discussed: FileType not in EDRMSSiteUsage (would multiply rows); Graph can replace the M365 usage report; Active Sites from Cloud Governance; month close for weekly vs monthly sources.
