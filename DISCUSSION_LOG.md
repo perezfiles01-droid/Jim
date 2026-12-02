@@ -232,3 +232,35 @@ AP_All_Users… files are pivot versions of the HR list.
 - Deck slide 2: permissions panel restored (ACG job, Graph Sites.Read.All, Purview AuditLogsQuery.Read.All; not needed: User.Read.All, Reports.Read.All); arrow labels no longer cover text; script updated.
 - Deck slide 2: bottom row now has "Manual files: Site list (VLOOKUP SITE) · HR All Users list · eTraining completion" (labels ready to hyperlink) beside "Database design: [ paste link here ]".
 - Documents test (item 20), 2 Dec 2026, test tenant site projectsite01 ("Centralized Declaration"): Graph search query (POST /v1.0/search/query, driveItem, path:"https://7rkd12.sharepoint.com/sites/projectsite01" IsDocument:true, FileType aggregation) returned 108 documents, 10 file types (docx 43, pdf 29, xlsx 15, csv 7, eml 6, txt 3, xls 2, tar 1, zip 1, pptx 1). Run as the test user (delegated, so only what that user can open). Next: run the Cloud Management Configuration Report on the same site and compare (No. Documents and No. File Types). Site has 11 visible libraries plus the list "flowtest" (list attachments not in the Graph figure); no Site Pages or Site Assets.
+
+### How to get No. Documents and No. File Types for a site in Microsoft Graph (used for the projectsite01 test, 2 Dec 2026)
+
+1. Open Graph Explorer: https://developer.microsoft.com/en-us/graph/graph-explorer?tenant=7rkd12.onmicrosoft.com and sign in as the test user.
+2. Optional, check the site opens: GET https://graph.microsoft.com/v1.0/sites/7rkd12.sharepoint.com:/sites/projectsite01
+3. Set the method dropdown (top left) to **POST** (not GET, or you get 415 Unsupported Media Type).
+4. Address bar: https://graph.microsoft.com/v1.0/search/query
+5. Request Headers tab: key `Content-Type`, value `application/json`, then Add.
+6. Request Body tab, paste:
+
+```json
+{
+  "requests": [
+    {
+      "entityTypes": ["driveItem"],
+      "query": { "queryString": "path:\"https://7rkd12.sharepoint.com/sites/projectsite01\" IsDocument:true" },
+      "size": 1,
+      "aggregations": [
+        { "field": "FileType", "size": 100, "bucketDefinition": { "sortBy": "count", "isDescending": true, "minimumCount": 0 } }
+      ]
+    }
+  ]
+}
+```
+
+7. Click Run query. If asked, Modify Permissions: consent Files.Read.All and Sites.Read.All.
+8. Read the result: `"total"` = No. Documents; number of entries under `"buckets"` = No. File Types (each bucket's `count` = files of that type).
+9. For another site, change only the address inside `path:"..."`.
+
+Notes: delegated access, so only files the signed-in user can open are counted; search index can lag a few minutes; list attachments are not included. Optional per-library check: GET https://graph.microsoft.com/v1.0/sites/{site-id}/lists?$select=id,displayName,list, then GET .../lists/{list-id}/items?$expand=fields($select=FileLeafRef,FSObjType)&$select=id&$top=999 (FSObjType 0 = file).
+
+Result for projectsite01: 108 documents, 10 file types (docx 43, pdf 29, xlsx 15, csv 7, eml 6, txt 3, xls 2, tar 1, zip 1, pptx 1). Cloud Management figure: pending.
