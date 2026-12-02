@@ -264,3 +264,32 @@ AP_All_Users… files are pivot versions of the HR list.
 Notes: delegated access, so only files the signed-in user can open are counted; search index can lag a few minutes; list attachments are not included. Optional per-library check: GET https://graph.microsoft.com/v1.0/sites/{site-id}/lists?$select=id,displayName,list, then GET .../lists/{list-id}/items?$expand=fields($select=FileLeafRef,FSObjType)&$select=id&$top=999 (FSObjType 0 = file).
 
 Result for projectsite01: 108 documents, 10 file types (docx 43, pdf 29, xlsx 15, csv 7, eml 6, txt 3, xls 2, tar 1, zip 1, pptx 1). Cloud Management figure: pending.
+
+### Documents test, site 2: HR_HongKong (2 Dec 2026)
+
+- Graph search (same POST query, path:"https://7rkd12.sharepoint.com/sites/HR_HongKong") returned total 0, although the libraries hold files. Search can miss sites/libraries (excluded from search or not indexed), so Search is not a safe source for document counts.
+- Graph lists call (GET https://graph.microsoft.com/v1.0/sites/7rkd12.sharepoint.com:/sites/HR_HongKong:/lists?$select=id,displayName,list) hides some system libraries (Form Templates, Site Pages, Style Library).
+- Graph items per library: GET https://graph.microsoft.com/v1.0/sites/7rkd12.sharepoint.com:/sites/HR_HongKong:/lists/{list-id}/items?$expand=fields($select=FileLeafRef,FSObjType)&$select=id&$top=999 (FSObjType 0 = file). Auditing = 3 files (docx 1, eml 2).
+- Whole site in one call, in the browser (SharePoint REST, counts include folders, no file types):
+  https://7rkd12.sharepoint.com/sites/HR_HongKong/_api/web/lists?$select=Title,ItemCount&$filter=Hidden eq false and BaseType eq 1
+
+| Library | Items |
+|---|---|
+| Auditing | 3 |
+| Budgeting Preparation, Implementation and Monitoring | 0 |
+| Documents | 27 |
+| Form Templates | 0 |
+| Site Collection Documents | 4 |
+| Site Collection Images | 0 |
+| Site Pages | 0 |
+| Style Library (system files) | 163 |
+| Total | 197 (user libraries only: 34) |
+
+Comparison with Cloud Management "No. Documents" (pending):
+
+| Site | All libraries | User libraries only | Cloud Management |
+|---|---|---|---|
+| projectsite01 | not checked | 108 (Graph search, 10 file types) | pending |
+| HR_HongKong | 197 | 34 | pending |
+
+Key question: does Cloud Management count system libraries (Style Library, Site Assets, Site Pages)? The client reference file did (Site Assets, Site Pages).
