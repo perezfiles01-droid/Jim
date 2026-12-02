@@ -23,7 +23,7 @@ fixed name. When a file changes, the file in the folder is replaced, never dupli
 | UtilizationReport-src.zip | Developers' code, current version 1.0.0.55 | 1dVNPZyJuyRkk9OmI2z-rVmIvlg_dzE83 |
 | edrms-utilization-report.sppkg | Developers' built package, 1.0.0.55 | 1sgqv6iq4b5earHABEjycgSwttPl3zy6w |
 | UtilizationReport-src 1.0.0.54 (old).zip / edrms-utilization-report 1.0.0.54 (old).sppkg | Previous pair, kept one version back | 1vlKm3oO4RsptTXtEyzLtyBhGj4HtlLyO / 1sZt-JzyqApjbAnPzSvtRi0MPjcfR-Rmw |
-| EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.89 | 1eSF989QjnFk9SGHGaC9gK2t2jbtP8HkC |
+| EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.90 | 1jbYwVXYwqOTtx1MgUUzQHOIa_3HdfIlV |
 | EDRMS Declared Records Merged.xlsx | Client file: site list, tab "VLOOKUP SITE" (personal data) | 1DQvBSs3qazTOqZZr-2R3yuWqV7fAjUUY |
 | All_Users_Staff_Consultants_Contractors.xlsx | Client file: HR All Users list (personal data) | 1wjSiVfYNuqSfYwNdYedrK6X6Qn02O-we |
 | Number_of_Participant_and_Completion.xlsx | Client file: Cornerstone eTraining completion (personal data) | 1JUyT2RVAkQ7GDAZMRFpHHQYhVf7NC16s |
@@ -70,9 +70,9 @@ prototype web part. Ask before making a change.
 | 1.0.0.53 | 1 Dec | Import moved to bottom of sidebar ("Import files", styled like Export); one upload per file; fixed hidden pop-up panels (Fluent layer host) |
 | 1.0.0.54 | 1 Dec | Import panel = the client's 3 files with the client's own column names; searches every sheet and first 15 rows for the header |
 | 1.0.0.55 | 2 Dec | Mockup A: Department + Count by in the Filtered results panel (results and chart); Report type, Display, Show #, View in a row in the chart card (chart only); "of X bank-wide" under each result box only when some departments are chosen; "N of M departments · Cumulative" line |
-| Prototype | | 1.0.83 → 1.0.89 alongside; 1.0.90 (Mockup A) not yet built |
+| Prototype | | 1.0.83 → 1.0.89 alongside; 1.0.90 = 1.0.0.55 (Floot rebuilt too) |
 
-Next version: 1.0.0.56 (prototype 1.0.90 still to carry 1.0.0.55's change; Floot app too).
+Next version: 1.0.0.56 (prototype 1.0.91).
 
 ## 4. Decisions made
 
@@ -206,4 +206,4 @@ AP_All_Users… files are pivot versions of the HR list.
   DISCUSSION_LOG.md (people by role), "START HERE" standing workflow in CLAUDE.md, Drive
   pointers in REPORT_HANDOFF.txt and sources/README.md. From now on both logs are updated together.
 - Explained Month vs Year under Cumulative with 1 period (same end date, so same figures: normal).
-- Delivered 1.0.0.55 (Mockup A filter layout), checked in a test copy (build 0 errors / 316 warnings; browser checks pass, no page scroll at 1600x900, 1840x1050, 2560x1440).
+- Delivered 1.0.0.55 (Mockup A filter layout), prototype web part 1.0.90 and Floot (same build), checked in a test copy (build 0 errors / 316 warnings; browser checks pass, no page scroll at 1600x900, 1840x1050, 2560x1440).
