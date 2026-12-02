@@ -188,6 +188,7 @@ AP_All_Users… files are pivot versions of the HR list.
 12. EDRMSSites.DepartmentId (column 3) still in the workbook: recommended to remove (site → division → department only). Workbook descriptions still say "Department list" / "Division list" imports: should say VLOOKUP OTHERS + HR list / HR list + VLOOKUP SITE.
 13. Proposed import rules (not yet confirmed with the lead developer): (a) division code not in Divisions → create it under the row's department and log it in ReportImportBatches; flag the row only if the department is unknown too; (b) division = department code (382 of 955 sites) or blank → the department's "HQ" division. Checked 2 Dec: 11 of 34 VLOOKUP division codes (367 sites) are not HR divisions.
 14. Deck: Morph stories done for every card (2 Dec). The relationship diagram was removed from the deck; slide 2 (how each table is filled) may still show EDRMSSites.DepartmentId.
+15. Active Sites definition, asked to the client 2 Dec: (a) Cloud Governance Workspace report Site Status = Active (site open; what is used now) or (b) used in the month, from ACG "Last Active Time" or M365 "Last Activity Date" (design notes planned M365). Also Inactive = not active, and whether Production = No sites are excluded. Waiting for the answer.
 11. Tell the lead developer: ACG sync updates only its own columns and never DivisionId (message drafted 2 Dec).
 
 ## 7. Last conversation points
@@ -214,3 +215,4 @@ AP_All_Users… files are pivot versions of the HR list.
 - Deck rebuilt on the ADB template with a simpler row layout (figure ← table ← source).
 - Deck: card stories open straight on the highlighted card (no repeated clean-screen slide); 32 slides.
 - Deck: relationship and sources slides removed, "how each table is filled" moved to slide 2, headline back-slide removed (29 slides).
+- Drafted the client question on the meaning of Active Sites (item 15).
