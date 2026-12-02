@@ -18,7 +18,7 @@ fixed name. When a file changes, the file in the folder is replaced, never dupli
 | Discussion Log.md | This file | (see folder) |
 | SENDOFF - paste into new chat.md | Paste into a new chat to continue | (see folder) |
 | Database Design - Util Reports.xlsx | The requester's database design, current version | 1XegbYnDMkwN10godEoASE0rThCmIN-Ug |
-| Report Sources and Database deck.pptx | 36 slides on the ADB template: report screens from 1.0.0.56; Morph stories (clean screen → spotlight → where each figure comes from → back) for the headline cards (replaces the old headline callout slide), the Sites tree, and each card (EDRMS Sites, ADB Users, Documents, Records, Physical), each before that card's callout slide; slide 1 table diagram (still shows EDRMSSites.DepartmentId) | 1dIxBW6Np0IUBI9XjoRQgPi31P3JYimRk |
+| Report Sources and Database deck.pptx | 34 slides, ADB template, report screens from 1.0.0.56. Slide 1: table diagram (still shows EDRMSSites.DepartmentId). Then Morph stories only (clean screen → spotlight → where each figure comes from → back): headline cards, filters and results, Sites tree, EDRMS Sites, ADB Users, Documents, Records, Physical. All callout-style slides removed at the requester's request (2 Dec) | 1P6RW0BhPpK7d_oLjFnLFI3EVtMQyg0K3 |
 | File Formats Source slide.pptx | 1 slide: File Formats Identified from FileType | 1qFjOmNGE-6ZplDt8mZYGanY-jgrz5kdp |
 | UtilizationReport-src.zip | Developers' code, current version 1.0.0.56 | 1yjzgwwc114g1WzcEtpVumnAoyi4Qf7Ti |
 | edrms-utilization-report.sppkg | Developers' built package, 1.0.0.56 | 1KmXr5cR5tquZQYLl6qRRHb3vaFtbhTAz |
@@ -210,3 +210,4 @@ AP_All_Users… files are pivot versions of the HR list.
 - Delivered 1.0.0.55 (Mockup A filter layout), prototype web part 1.0.90 and Floot (same build), checked in a test copy (build 0 errors / 316 warnings; browser checks pass, no page scroll at 1600x900, 1840x1050, 2560x1440).
 - Delivered 1.0.0.56 (Display moved up, mockup D1) and prototype 1.0.91; Floot still on 1.0.0.55.
 - Deck updated to the 1.0.0.56 screens; headline callout slide replaced by a Morph story; saved to Drive.
+- Deck: all callout-style slides removed; filters slide replaced by a Morph story (34 slides).
