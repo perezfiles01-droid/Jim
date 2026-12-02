@@ -4,7 +4,7 @@
 
 # EDRMS Utilization Report: discussion log
 
-Last updated: 2 Dec 2026. This file is the detailed record of the working chat. It is
+Last updated: 2 Dec 2026 (1.0.0.55). This file is the detailed record of the working chat. It is
 replaced (not added to) each time it is updated, so it always shows the current state.
 
 ## 1. Where everything is
@@ -20,9 +20,9 @@ fixed name. When a file changes, the file in the folder is replaced, never dupli
 | Database Design - Util Reports.xlsx | The requester's database design, current version | 1XegbYnDMkwN10godEoASE0rThCmIN-Ug |
 | Report Sources and Database deck.pptx | 11 slides on the ADB template (ITD title slide, footer, "INTERNAL" line): 1 title; 2-8 each report screen with numbered callouts (figure, table, source); 9 where each source comes from; 10 table diagram with arrows; 11 manual files vs system jobs, permissions needed, 3 link labels to hyperlink | (see folder) |
 | File Formats Source slide.pptx | 1 slide: File Formats Identified from FileType | 1qFjOmNGE-6ZplDt8mZYGanY-jgrz5kdp |
-| UtilizationReport-src.zip | Developers' code, current version 1.0.0.54 | 1vlKm3oO4RsptTXtEyzLtyBhGj4HtlLyO |
-| edrms-utilization-report.sppkg | Developers' built package, 1.0.0.54 | 1sZt-JzyqApjbAnPzSvtRi0MPjcfR-Rmw |
-| UtilizationReport-src 1.0.0.53 (old).zip / edrms-utilization-report 1.0.0.53 (old).sppkg | Previous pair, kept one version back | 1c7FaPiuJjKURC-7M4T6bHQ-OeAGE82g3 / 1TFTzzE7QFC_F92TZ86uyF6cakQ6Jz-Df |
+| UtilizationReport-src.zip | Developers' code, current version 1.0.0.55 | 1dVNPZyJuyRkk9OmI2z-rVmIvlg_dzE83 |
+| edrms-utilization-report.sppkg | Developers' built package, 1.0.0.55 | 1sgqv6iq4b5earHABEjycgSwttPl3zy6w |
+| UtilizationReport-src 1.0.0.54 (old).zip / edrms-utilization-report 1.0.0.54 (old).sppkg | Previous pair, kept one version back | 1vlKm3oO4RsptTXtEyzLtyBhGj4HtlLyO / 1sZt-JzyqApjbAnPzSvtRi0MPjcfR-Rmw |
 | EDRMS_Utilization_Report_SharePoint_2026-10-07.sppkg | Prototype web part (same code, old IDs), version 1.0.89 | 1eSF989QjnFk9SGHGaC9gK2t2jbtP8HkC |
 | EDRMS Declared Records Merged.xlsx | Client file: site list, tab "VLOOKUP SITE" (personal data) | 1DQvBSs3qazTOqZZr-2R3yuWqV7fAjUUY |
 | All_Users_Staff_Consultants_Contractors.xlsx | Client file: HR All Users list (personal data) | 1wjSiVfYNuqSfYwNdYedrK6X6Qn02O-we |
@@ -69,9 +69,10 @@ prototype web part. Ask before making a change.
 | 1.0.0.52 | 1 Dec | Department Insights moved under "For future release", disabled |
 | 1.0.0.53 | 1 Dec | Import moved to bottom of sidebar ("Import files", styled like Export); one upload per file; fixed hidden pop-up panels (Fluent layer host) |
 | 1.0.0.54 | 1 Dec | Import panel = the client's 3 files with the client's own column names; searches every sheet and first 15 rows for the header |
-| Prototype | | 1.0.83 → 1.0.89 alongside |
+| 1.0.0.55 | 2 Dec | Mockup A: Department + Count by in the Filtered results panel (results and chart); Report type, Display, Show #, View in a row in the chart card (chart only); "of X bank-wide" under each result box only when some departments are chosen; "N of M departments · Cumulative" line |
+| Prototype | | 1.0.83 → 1.0.89 alongside; 1.0.90 (Mockup A) not yet built |
 
-Next version: 1.0.0.55 (prototype 1.0.90).
+Next version: 1.0.0.56 (prototype 1.0.90 still to carry 1.0.0.55's change; Floot app too).
 
 ## 4. Decisions made
 
@@ -171,18 +172,21 @@ AP_All_Users… files are pivot versions of the HR list.
 1. Confirm HR Email Id = Microsoft 365 sign-in (UPN); Active Users matching depends on it.
 2. Test/UAT site exclusion: VLOOKUP has Production Yes/No, but IsProduction is not in the
    current design; decide how the developers exclude test sites.
-3. Purview weekly import feasibility (lead developer); retention in ADB tenant (180 days or 1 year).
+3. Purview weekly import feasibility (the lead developer); retention in ADB tenant (180 days or 1 year).
 4. Microsoft Graph job for FileType: not built or tested.
 5. Developers' Web API needs queries for every figure; today it returns only Active Sites,
    Documents, Records Declared and sites per department; the rest is sample data.
-6. The lead developer's question whether the imports are a new CR: confirm with the lead/client.
-7. DepartmentName source (full names) not available.
+6. the lead developer's question whether the imports are a new CR: confirm with the lead/client.
+7. DepartmentName: full names DO exist for 96 departments (Merged file, VLOOKUP OTHERS tab, columns Dept / Department Name). Only 9 HR codes have none (ADBI, BDIR, BPMS, DOC, ITID, OPPP, SDCC, SG, TRANS): ask the client where they belong.
 8. Practice database in Floot not yet updated to the current design.
 9. Workbook tidy items on EDRMSUsers: A2 description still says "one row per person";
    ReportMonth row missing Release Effective and Remarks; Departments descriptions still say
    "Department list" import.
 10. Import rule for a Division code in the site list that is not in Divisions (old codes):
     map or flag the row.
+12. EDRMSSites.DepartmentId (column 3) still in the workbook: recommended to remove (site → division → department only). Workbook descriptions still say "Department list" / "Division list" imports: should say VLOOKUP OTHERS + HR list / HR list + VLOOKUP SITE.
+13. Proposed import rules (not yet confirmed with the lead developer): (a) division code not in Divisions → create it under the row's department and log it in ReportImportBatches; flag the row only if the department is unknown too; (b) division = department code (382 of 955 sites) or blank → the department's "HQ" division. Checked 2 Dec: 11 of 34 VLOOKUP division codes (367 sites) are not HR divisions.
+14. Morph explainer slides: tree story sample sent (clean UI → spotlight → zoom → connections); waiting for approval before doing EDRMS Sites, ADB Users, Documents/Records/Physical. The deck's slide 1 diagram still shows EDRMSSites.DepartmentId.
 11. Tell the lead developer: ACG sync updates only its own columns and never DivisionId (message drafted 2 Dec).
 
 ## 7. Last conversation points
@@ -190,7 +194,7 @@ AP_All_Users… files are pivot versions of the HR list.
 1 Dec, with the lead developer:
 - Agreed: remove SiteDivisionsList; keep the site list import; DivisionId set at import.
 - Sent the lead developer the database design changes summary and points to review.
-- The lead developer could not open ADB SharePoint links; files to be sent directly in Teams
+- the lead developer could not open ADB SharePoint links; files to be sent directly in Teams
   (HR and Cornerstone files contain names and emails).
 - Explained Department 1–n Division 1–n Site to the lead developer.
 
@@ -201,3 +205,5 @@ AP_All_Users… files are pivot versions of the HR list.
 - Renamed the working folder to "R2026.4 Utilization Report". Set up GitHub to mirror it:
   DISCUSSION_LOG.md (people by role), "START HERE" standing workflow in CLAUDE.md, Drive
   pointers in REPORT_HANDOFF.txt and sources/README.md. From now on both logs are updated together.
+- Explained Month vs Year under Cumulative with 1 period (same end date, so same figures: normal).
+- Delivered 1.0.0.55 (Mockup A filter layout), checked in a test copy (build 0 errors / 316 warnings; browser checks pass, no page scroll at 1600x900, 1840x1050, 2560x1440).
