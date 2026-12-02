@@ -18,7 +18,7 @@ fixed name. When a file changes, the file in the folder is replaced, never dupli
 | Discussion Log.md | This file | (see folder) |
 | SENDOFF - paste into new chat.md | Paste into a new chat to continue | (see folder) |
 | Database Design - Util Reports.xlsx | The requester's database design, current version | 1XegbYnDMkwN10godEoASE0rThCmIN-Ug |
-| Report Sources and Database deck.pptx | 37 slides on the ADB ITD template (title slide, footer, INTERNAL line). Slides: title, table relationship diagram, where each source comes from, then Morph stories (clean screen → spotlight → one row per figure: figure ← table ← source, small dot legend → back) for headline figures, filters and results, Sites tree, EDRMS Sites, ADB Users, Documents, Records, Physical; manual files vs jobs at the end. No callout slides (requester, 2 Dec) | 1wRGcKI3qsBiVNKP_mJiYv-0-RCkPLsAa |
+| Report Sources and Database deck.pptx | 32 slides on the ADB ITD template (title slide, footer, INTERNAL line). Slides: title, table relationship diagram, where each source comes from, then Morph stories (clean screen → spotlight → one row per figure: figure ← table ← source, small dot legend → back) for headline figures, filters and results, Sites tree, EDRMS Sites, ADB Users, Documents, Records, Physical; manual files vs jobs at the end. No callout slides (requester, 2 Dec) | 1il32dBnwLS8qs2Si4Ru9ZG3Zr0U6yyat |
 | File Formats Source slide.pptx | 1 slide: File Formats Identified from FileType | 1qFjOmNGE-6ZplDt8mZYGanY-jgrz5kdp |
 | UtilizationReport-src.zip | Developers' code, current version 1.0.0.56 | 1yjzgwwc114g1WzcEtpVumnAoyi4Qf7Ti |
 | edrms-utilization-report.sppkg | Developers' built package, 1.0.0.56 | 1KmXr5cR5tquZQYLl6qRRHb3vaFtbhTAz |
@@ -212,3 +212,4 @@ AP_All_Users… files are pivot versions of the HR list.
 - Deck updated to the 1.0.0.56 screens; headline callout slide replaced by a Morph story; saved to Drive.
 - Deck: all callout-style slides removed; filters slide replaced by a Morph story (34 slides).
 - Deck rebuilt on the ADB template with a simpler row layout (figure ← table ← source).
+- Deck: card stories open straight on the highlighted card (no repeated clean-screen slide); 32 slides.
