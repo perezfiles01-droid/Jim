@@ -60,8 +60,8 @@ The working copy lives only in a session's scratch space, so a new session start
 from the latest delivered zip.
 
 1. **Latest version:** 1.0.0.60. It is in the requester's Google Drive as
-   `UtilizationReport-src.zip` (Drive file id `1JpK3JcvpcIDzuK_-bAa-fOTG6VXwslbA`).
-   The built package is `edrms-utilization-report.sppkg` (id `1PrQOZ1Vox7pbkIBGPLNIXv7f4yLyFktD`).
+   `UtilizationReport-src.zip` (Drive file id `1EoZk8Ms2YN9U8-CTkDawn-n8I3i4hVuh`).
+   The built package is `edrms-utilization-report.sppkg` (id `1ZKYqLvqR2jhirN8jDGd6SlRTJQXIgf7S`).
    Older copies are titled "(old)". Since 1 Dec 2026 both live in the Drive folder
    "EDRMS Utilization Report - Working Folder" (id `1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a`):
    upload new pairs there (parent id), not to My Drive root. The folder also holds
