@@ -59,9 +59,9 @@ current design into it is **`PORT_PLAN.md`**.
 The working copy lives only in a session's scratch space, so a new session starts
 from the latest delivered zip.
 
-1. **Latest version:** 1.0.0.61. It is in the requester's Google Drive as
-   `UtilizationReport-src.zip` (Drive file id `1mIzWy3Qf_ydQy8ood0ALXmAPnHrhUeDR`).
-   The built package is `edrms-utilization-report.sppkg` (id `1TV0Mqk16OdmrGDS2SPG_aoZDgFzCN_BE`).
+1. **Latest version:** 1.0.0.62. It is in the requester's Google Drive as
+   `UtilizationReport-src.zip` (Drive file id `1D5fbAUKVP-wrCcihRWZ-azE_9G3xrc3n`).
+   The built package is `edrms-utilization-report.sppkg` (id `1Os7pVUsto6-UmBWtVwDUAgf_VSd09-up`).
    Older copies are titled "(old)". Since 1 Dec 2026 both live in the Drive folder
    "EDRMS Utilization Report - Working Folder" (id `1GOXO_dkq9tsUhlWTSCli1rewONrdpS6a`):
    upload new pairs there (parent id), not to My Drive root. The folder also holds
