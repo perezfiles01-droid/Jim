@@ -1,6 +1,6 @@
 EDRMS UTILIZATION REPORT: HOW TO CONTINUE IN A NEW CHAT
 =======================================================
-Last updated: 7 Dec 2026. Current version: 1.0.0.63.
+Last updated: 7 Dec 2026. Current version: 1.0.0.64.
 
 
 FIRST: the current state, decisions, open items and every file are in the Google
@@ -123,8 +123,8 @@ B5. Formatting (exactly the developers' style)
      reformat them wholesale, only edit the lines needed.
 
 B6. Deliver (every change)
-   1. Raise the version in config/package-solution.json (1.0.0.63 ->
-      1.0.0.64 and so on) and rebuild.
+   1. Raise the version in config/package-solution.json (1.0.0.64 ->
+      1.0.0.65 and so on) and rebuild.
    2. Update CHANGES.md at the zip root: the version line, a summary
       bullet and the new/changed/removed file lists.
    3. Commit in the local git.
@@ -143,7 +143,8 @@ B6. Deliver (every change)
       test copy, not in SharePoint), the App Catalog link with Replace,
       and Ctrl+Shift+R.
 
-B7. What the report looks like now (1.0.0.63), so nothing is undone
+B7. What the report looks like now (1.0.0.64), so nothing is undone
+   - 1.0.0.64: a page refresh opens the default view and clears the saved address; a copied link still opens its view; home icon and left menu keep filters.
    - 1.0.0.63: left menu Bank-wide Oversight = home icon (back to overview, all filters kept); shorter "Data up to" (i) saying the report refreshes daily.
    - 1.0.0.62: ADB Users boxes Headcount, Completed training and Completion rate show "as of <month>" under the label (monthly uploads); Active and Inactive Users have no date.
    - 1.0.0.61: header reads "Data up to <date>" (cut-off date the figures cover, e.g. 30 Nov for a run finishing 1 Dec); its (i) explains the all-or-nothing refresh, daily cards, and monthly HR and Cornerstone.
