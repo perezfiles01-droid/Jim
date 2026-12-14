@@ -217,3 +217,5 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.63 (7 Dec 2026): left menu works like the home icon (filters kept); shorter "Data up to" (i). Prototype web part 1.0.98.
 - 1.0.0.64 (9 Dec 2026): refresh opens the default view; copied links still restore their view. Prototype web part 1.0.99.
 - 1.0.0.65 (11 Dec 2026): house icon always shown. Prototype web part 1.0.100.
+- 1.0.0.66 (14 Dec 2026): Import files panel like the Board Meeting upload panel. Prototype web part 1.0.101.
+- 1.0.0.67 (14 Dec 2026): Records and Physical "Live" / "as of" lines; Declaration Rate at the weekly scan. Prototype web part 1.0.102.
