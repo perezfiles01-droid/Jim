@@ -219,3 +219,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.65 (11 Dec 2026): house icon always shown. Prototype web part 1.0.100.
 - 1.0.0.66 (14 Dec 2026): Import files panel like the Board Meeting upload panel. Prototype web part 1.0.101.
 - 1.0.0.67 (14 Dec 2026): Records and Physical "Live" / "as of" lines; Declaration Rate at the weekly scan. Prototype web part 1.0.102.
+- 1.0.0.68 (14 Dec 2026): export loading screen (PDF and PowerPoint). Prototype web part 1.0.103.
