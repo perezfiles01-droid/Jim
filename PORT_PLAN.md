@@ -220,3 +220,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.66 (14 Dec 2026): Import files panel like the Board Meeting upload panel. Prototype web part 1.0.101.
 - 1.0.0.67 (14 Dec 2026): Records and Physical "Live" / "as of" lines; Declaration Rate at the weekly scan. Prototype web part 1.0.102.
 - 1.0.0.68 (14 Dec 2026): export loading screen (PDF and PowerPoint). Prototype web part 1.0.103.
+- 1.0.0.69 (14 Dec 2026): export progress box, report usable during export (off-screen capture). Prototype web part 1.0.104.
