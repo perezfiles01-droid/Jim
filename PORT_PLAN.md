@@ -225,3 +225,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.71 (14 Dec 2026): spinner on the Export button instead of the progress box. Prototype web part 1.0.106.
 - 1.0.0.72 (15 Dec 2026): sidebar icons match the developers (Board, Diamond, bulleted list). Prototype web part 1.0.107.
 - 1.0.0.73 (15 Dec 2026): Documents breakdown boxes show "as of <last documents scan>". Prototype web part 1.0.108.
+- 1.0.0.74 (15 Dec 2026): nothing in the report can be selected or copied (new hooks/useNoCopy.ts). Prototype web part 1.0.109.
