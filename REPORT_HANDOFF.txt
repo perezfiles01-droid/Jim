@@ -151,6 +151,7 @@ B7. What the report looks like now (1.0.0.72), so nothing is undone
    - 1.0.0.69: replaces that screen with a small progress box (bottom right); the report stays usable; PowerPoint drawn off screen from the filters at the time of the click.
    - 1.0.0.70: each card slide shows Current month and Previous month side by side.
    - 1.0.0.71: no progress box; the Export button shows a spinner (text stays "Export") until the file downloads.
+   - 1.0.0.72: sidebar icons as the developers: Board (Department Insights), Diamond (Project Insights), bulleted list (Institutional File Plan).
    - 1.0.0.64: a page refresh opens the default view and clears the saved address; a copied link still opens its view; home icon and left menu keep filters.
    - 1.0.0.63: left menu Bank-wide Oversight = home icon (back to overview, all filters kept); shorter "Data up to" (i) saying the report refreshes daily.
    - 1.0.0.62: ADB Users boxes Headcount, Completed training and Completion rate show "as of <month>" under the label (monthly uploads); Active and Inactive Users have no date.

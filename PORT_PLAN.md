@@ -223,3 +223,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.69 (14 Dec 2026): export progress box, report usable during export (off-screen capture). Prototype web part 1.0.104.
 - 1.0.0.70 (14 Dec 2026): PowerPoint card slides show Current and Previous month side by side. Prototype web part 1.0.105.
 - 1.0.0.71 (14 Dec 2026): spinner on the Export button instead of the progress box. Prototype web part 1.0.106.
+- 1.0.0.72 (15 Dec 2026): sidebar icons match the developers (Board, Diamond, bulleted list). Prototype web part 1.0.107.
