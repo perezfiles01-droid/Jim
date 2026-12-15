@@ -229,3 +229,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.75 (15 Dec 2026): PDF export the same on any screen; chart never split. Prototype web part 1.0.110.
 - 1.0.0.76 (15 Dec 2026): HR All Users list upload updates the report (browser only; new services/uploads/hrUpload.ts). Prototype web part 1.0.111.
 - 1.0.0.77 (15 Dec 2026): eTraining completion upload updates the report (matched to the HR upload by email). Prototype web part 1.0.112.
+- 1.0.0.78 (15 Dec 2026): site list upload replaces the sample sites (UAT left out; Active = Total). Prototype web part 1.0.113.
