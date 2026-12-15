@@ -227,3 +227,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.73 (15 Dec 2026): Documents breakdown boxes show "as of <last documents scan>". Prototype web part 1.0.108.
 - 1.0.0.74 (15 Dec 2026): nothing in the report can be selected or copied (new hooks/useNoCopy.ts). Prototype web part 1.0.109.
 - 1.0.0.75 (15 Dec 2026): PDF export the same on any screen; chart never split. Prototype web part 1.0.110.
+- 1.0.0.76 (15 Dec 2026): HR All Users list upload updates the report (browser only; new services/uploads/hrUpload.ts). Prototype web part 1.0.111.
