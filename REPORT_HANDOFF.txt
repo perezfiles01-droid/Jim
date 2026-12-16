@@ -124,7 +124,7 @@ B5. Formatting (exactly the developers' style)
 
 B6. Deliver (every change)
    1. Raise the version in config/package-solution.json (1.0.0.80 ->
-      1.0.0.66 and so on) and rebuild.
+      1.0.0.81 and so on) and rebuild.
    2. Update CHANGES.md at the zip root: the version line, a summary
       bullet and the new/changed/removed file lists.
    3. Commit in the local git.
