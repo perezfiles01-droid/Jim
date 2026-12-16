@@ -233,3 +233,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.79 (15 Dec 2026): department and division list upload (expected columns). Prototype web part 1.0.114.
 - 1.0.0.80 (16 Dec 2026): Training Completion Rate against staff only. Prototype web part 1.0.115.
 - 1.0.0.81 (16 Dec 2026): combined HR and training list upload; tooltips updated. Prototype web part 1.0.116.
+- 1.0.0.82 (16 Dec 2026): total row fixed at the bottom of breakdown tables. Prototype web part 1.0.117.
