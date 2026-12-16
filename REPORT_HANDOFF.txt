@@ -1,6 +1,6 @@
 EDRMS UTILIZATION REPORT: HOW TO CONTINUE IN A NEW CHAT
 =======================================================
-Last updated: 16 Dec 2026. Current version: 1.0.0.80.
+Last updated: 16 Dec 2026. Current version: 1.0.0.81.
 
 
 FIRST: the current state, decisions, open items and every file are in the Google
@@ -123,8 +123,8 @@ B5. Formatting (exactly the developers' style)
      reformat them wholesale, only edit the lines needed.
 
 B6. Deliver (every change)
-   1. Raise the version in config/package-solution.json (1.0.0.80 ->
-      1.0.0.81 and so on) and rebuild.
+   1. Raise the version in config/package-solution.json (1.0.0.81 ->
+      1.0.0.82 and so on) and rebuild.
    2. Update CHANGES.md at the zip root: the version line, a summary
       bullet and the new/changed/removed file lists.
    3. Commit in the local git.
@@ -143,7 +143,7 @@ B6. Deliver (every change)
       test copy, not in SharePoint), the App Catalog link with Replace,
       and Ctrl+Shift+R.
 
-B7. What the report looks like now (1.0.0.80), so nothing is undone
+B7. What the report looks like now (1.0.0.81), so nothing is undone
    - 1.0.0.65: house icon always shown beside the title; does nothing on the overview.
    - 1.0.0.66: Import files panel: file type dropdown, Upload button, last imported note, Cancel/Upload, success message.
    - 1.0.0.67: Records and Physical boxes show "Live" or "as of <documents scan>"; Declaration Rate uses records counted at the scan; Previous month shows no line.
@@ -160,6 +160,7 @@ B7. What the report looks like now (1.0.0.80), so nothing is undone
    - 1.0.0.78: uploading the site list replaces the sample sites (UAT/test left out; all sites active).
    - 1.0.0.79: department and division list upload (expected columns until the client file arrives); all four uploads work in the browser.
    - 1.0.0.80: Training Completion Rate counts staff only (Employee Type = Staff).
+   - 1.0.0.81: one "HR and training list" upload replaces the HR and eTraining uploads.
    - 1.0.0.64: a page refresh opens the default view and clears the saved address; a copied link still opens its view; home icon and left menu keep filters.
    - 1.0.0.63: left menu Bank-wide Oversight = home icon (back to overview, all filters kept); shorter "Data up to" (i) saying the report refreshes daily.
    - 1.0.0.62: ADB Users boxes Headcount, Completed training and Completion rate show "as of <month>" under the label (monthly uploads); Active and Inactive Users have no date.
