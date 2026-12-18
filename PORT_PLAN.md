@@ -236,3 +236,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.82 (16 Dec 2026): total row fixed at the bottom of breakdown tables. Prototype web part 1.0.117.
 - 1.0.0.83 (16 Dec 2026): ADB Users table first column "Departments". Prototype web part 1.0.118.
 - 1.0.0.84 (18 Dec 2026): MDM department and division mapping in uploads and sample data. Prototype web part 1.0.119.
+- 1.0.0.85 (18 Dec 2026): all 36 MDM departments in the sample. Prototype web part 1.0.120.
