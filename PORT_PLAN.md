@@ -242,3 +242,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.88 (21 Dec 2026): Department list and Division list imports (separate files) with permanent EDRMS IDs, Active column, locked current columns checked on upload, complete current list on download. Prototype web part 1.0.123.
 - 1.0.0.89 (21 Dec 2026): downloaded department and division lists locked and greyed in Excel (sheet protection, Active Yes/No dropdown). Prototype web part 1.0.124.
 - 1.0.0.90 (21 Dec 2026): Filtered results Users box adds up the headcount, matching the ADB Users card. Prototype web part 1.0.125.
+- 1.0.0.91 (21 Dec 2026): overview chart only departments with data for site-based types; PDF chart paging (about 10 departments per page, own axis). Prototype web part 1.0.126.
