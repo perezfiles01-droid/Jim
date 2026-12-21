@@ -240,3 +240,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.86 (20 Dec 2026): sample on the 42 production sites. Prototype web part 1.0.121.
 - 1.0.0.87 (20 Dec 2026): ADB Users sample from HR and Training counts. Prototype web part 1.0.122.
 - 1.0.0.88 (21 Dec 2026): Department list and Division list imports (separate files) with permanent EDRMS IDs, Active column, locked current columns checked on upload, complete current list on download. Prototype web part 1.0.123.
+- 1.0.0.89 (21 Dec 2026): downloaded department and division lists locked and greyed in Excel (sheet protection, Active Yes/No dropdown). Prototype web part 1.0.124.
