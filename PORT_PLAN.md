@@ -244,3 +244,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.90 (21 Dec 2026): Filtered results Users box adds up the headcount, matching the ADB Users card. Prototype web part 1.0.125.
 - 1.0.0.91 (21 Dec 2026): overview chart only departments with data for site-based types; PDF chart paging (about 10 departments per page, own axis). Prototype web part 1.0.126.
 - 1.0.0.92 (22 Dec 2026): active MDM units only; Active Users from IsActive; training over everyone; import files with database column names and MDM type. Prototype web part 1.0.127.
+- 1.0.0.93 (22 Dec 2026): nothing under an expired department or division is counted (headcount 12,296). Prototype web part 1.0.128.
