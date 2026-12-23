@@ -246,3 +246,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.92 (22 Dec 2026): active MDM units only; Active Users from IsActive; training over everyone; import files with database column names and MDM type. Prototype web part 1.0.127.
 - 1.0.0.93 (22 Dec 2026): nothing under an expired department or division is counted (headcount 12,296). Prototype web part 1.0.128.
 - 1.0.0.94 (22 Dec 2026): level-3 units not counted (headcount 12,292). Prototype web part 1.0.129.
+- 1.0.0.95 (23 Dec 2026): EDRMS Sites counts production and test sites (104 = 42 + 62); Site list and HR and training list imports get "Download the current list" with the key column locked (URL and Site Name; Email Id), Site list adds GoLiveDate and HandoverDate. Prototype web part 1.0.130.
