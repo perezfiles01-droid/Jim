@@ -1,13 +1,13 @@
 // Guard: export with 300 departments (600 sites). Fails if a page or slide
 // overflows, pages differ in scale, page numbers skip, or totals do not add up.
 const {chromium}=require('playwright');const XLSX=require('../src/v54/UtilizationReport/node_modules/xlsx');const {execSync}=require('child_process');const fs=require('fs');
-(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:1600,height:1000},acceptDownloads:true});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(/Assertion failed/.test(m.text()))errs.push('assert: '+m.text())});
+(async()=>{const b=await chromium.launch();const c=await b.newContext({viewport:{width:+(process.env.VW||1864),height:+(process.env.VH||983)},acceptDownloads:true});const p=await c.newPage();const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(/Assertion failed/.test(m.text()))errs.push('assert: '+m.text())});
 let fails=0;const ok=(n,x)=>{if(!x)fails++;console.log((x?'PASS ':'FAIL ')+n)};const PART=process.argv[2]||'all';const on=x=>PART==='all'||PART===x;const D=__dirname+'/g_'+PART+'/';fs.rmSync(D,{recursive:true,force:true});fs.mkdirSync(D);
 await p.goto('file://'+__dirname+'/index.html');await p.waitForTimeout(3000);await p.evaluate(()=>localStorage.clear());await p.reload();await p.waitForTimeout(3500);
 const N=150;const rows=[['URL','Site Name','Department','Division','Production']];let sites=0;
 for(let i=1;i<=N;i++){const d='Z'+String(i).padStart(3,'0');for(let k=0;k<=i%3;k++){rows.push(['https://x.sharepoint.com/sites/'+d+'_'+k,d+' site '+k,d,d,'Yes']);sites++;}}
 const w=XLSX.utils.book_new();XLSX.utils.book_append_sheet(w,XLSX.utils.aoa_to_sheet(rows),'Sites');XLSX.writeFile(w,D+'big.xlsx');
-if(PART!=='real'){await p.locator('text=Import files').first().click();await p.waitForTimeout(800);await p.getByText('Select a file type').last().click();await p.getByRole('option',{name:'Site list',exact:true}).click();await p.waitForTimeout(400);
+if(!/^real/.test(PART)){await p.locator('text=Import files').first().click();await p.waitForTimeout(800);await p.getByText('Select a file type').last().click();await p.getByRole('option',{name:'Site list',exact:true}).click();await p.waitForTimeout(400);
 await p.locator('input[type=file]').setInputFiles(D+'big.xlsx');await p.waitForTimeout(1500);await p.getByRole('button',{name:'Upload',exact:true}).last().click();await p.waitForTimeout(2500);
 const body=()=>p.evaluate(()=>document.body.innerText.replace(/\s+/g,' '));
 ok('card shows '+sites+' sites',new RegExp('EDRMS Sites '+sites.toLocaleString('en-US')).test(await body()));}
@@ -33,7 +33,7 @@ console.log('breakdown',tot);ok('breakdown lists every department',tot.n>=N);ok(
 await exp('PDF','big_table.pdf');const t=pdfCheck('big_table.pdf','table PDF');ok('table PDF runs over several pages',t.pages>=Math.ceil(N/40));
 const fullH=Math.max(...t.imgs.map(i=>i.h));ok('table pages full except the last (within one department)',t.imgs.slice(0,-1).every(i=>i.h>fullH*0.85));
 }
-if(on('ppt')){
+if(on('ppt')||PART==='realppt'){
 // 3. PowerPoint: every picture inside its slide, page numbers run 1..n per view.
 await exp('PowerPoint','big.pptx');execSync('rm -rf '+D+'pp && mkdir '+D+'pp && cd '+D+'pp && unzip -q ../big.pptx');
 const sl=fs.readdirSync(D+'pp/ppt/slides').filter(x=>/^slide\d+\.xml$/.test(x)).sort((a,b)=>parseInt(a.slice(5))-parseInt(b.slice(5)));
@@ -57,7 +57,8 @@ await exp('PDF','open.pdf');const q=pdfCheck('open.pdf','expanded PDF');
 }
 if(on('real')){
 // 5. Today's data: every card.
-for(const card of ['EDRMS Sites','ADB Users','Documents in EDRMS','Records Declared in EDRMS']){const l=p.locator('[aria-label="'+card+'"]').first();if(!await l.count()){console.log('no card',card);continue;}await l.click();await p.waitForTimeout(1200);const f=card.replace(/ /g,'_')+'.pdf';await exp('PDF',f);pdfCheck(f,card);}
+await exp('PDF','Overview.pdf');pdfCheck('Overview.pdf','Overview');
+for(const card of ['EDRMS Sites','ADB Users','Documents in EDRMS','Records Declared in EDRMS','Physical Records Identified in EDRMS']){const l=p.locator('[aria-label="'+card+'"]').first();if(!await l.count()){console.log('no card',card);continue;}await l.click();await p.waitForTimeout(1200);const f=card.replace(/ /g,'_')+'.pdf';await exp('PDF',f);pdfCheck(f,card);}
 }
 ok('no script errors',errs.length===0);if(errs.length)console.log(errs.slice(0,3));
 console.log(fails?'GUARD FAILED: '+fails:'GUARD PASSED');await b.close();process.exit(fails?1:0);})();

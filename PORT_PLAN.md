@@ -248,3 +248,4 @@ exact layout and information they want. It stays as the developers have it.
 - 1.0.0.94 (22 Dec 2026): level-3 units not counted (headcount 12,292). Prototype web part 1.0.129.
 - 1.0.0.95 (23 Dec 2026): EDRMS Sites counts production and test sites (104 = 42 + 62); Site list and HR and training list imports get "Download the current list" with the key column locked (URL and Site Name; Email Id), Site list adds GoLiveDate and HandoverDate. Prototype web part 1.0.130.
 - 1.0.0.96 (23 Dec 2026): PDF and PowerPoint exports hold any number of departments (same scale, repeated headers, page numbers, shared chart axis). Prototype web part 1.0.131.
+- 1.0.0.97 (23 Dec 2026): PDF header drawn once at full width on any screen size; exports no longer come out empty when the report resizes; total row readable in every exported table. Prototype web part 1.0.132.
